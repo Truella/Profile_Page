@@ -114,7 +114,11 @@ section {
 	color: #3a3a3a;
 }
 .bio {
-	line-height: 1.5;
+	line-height: 1.6;
+	text-align: justify;
+	hyphens: none;
+	overflow-wrap: break-word;
+	word-wrap: break-word;
 }
 .socials_link {
 	color: #27272a;

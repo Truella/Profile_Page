@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Mistura's Profile</title>
+		<link rel="stylesheet" href="styles.css" />
+		<script
+			src="https://kit.fontawesome.com/6e8aee6f47.js"
+			crossorigin="anonymous"
+		></script>
+	</head>
+	<body>
+		<article data-testid="test-profile-card" class="profile_card_container">
+			<div class="time_container">
+				<p>
+					Hi there! Welcome to my profile page. The time is
+					<span data-testid="test-user-time" id="current_time"></span> in
+					milliseconds!
+				</p>
+			</div>
+			<section>
+				<figure class="avatar_container">
+					<img
+						src="images/Mistura.jpg"
+						alt="Mistura's avatar"
+						data-testid="test-user-avatar"
+						class="avatar"
+					/>
+				</figure>
+				<h2 data-testid="test-user-name" class="name_header">
+					Suleiman Olayemi Mistura
+				</h2>
+				<p data-testid="test-user-bio" class="bio">
+					I’m a passionate Frontend Web Developer who enjoys creating
+					user-friendly and visually appealing web applications. I love turning
+					ideas into responsive designs and continuously learning new
+					technologies to improve my craft.
+				</p>
+				<ul
+					data-testid="test-user-social-links"
+					class="socials_links_container"
+				>
+					<li>
+						<a
+							href="https://www.linkedin.com/in/suleimanolayemimistura/"
+							target="_blank"
+							rel="noopener noreferrer"
+							aria-label="Visit Mistura’s LinkedIn profile"
+                            class="socials_link"
+							>LinkedIn
+							<span><i class="fa-solid fa-arrow-up-right-from-square"></i></span
+						></a>
+					</li>
+					<li>
+						<a
+							href="https://github.com/Truella"
+							target="_blank"
+							rel="noopener noreferrer"
+							aria-label="Visit Mistura’s Github profile"
+                            class="socials_link"
+							>Github <span><i class="fa-solid fa-arrow-up-right-from-square"></i></a
+						>
+					</li>
+					<li>
+						<a
+							href="https://www.instagram.com/__truella/"
+							target="_blank"
+							rel="noopener noreferrer"
+							aria-label="Visit Mistura’s Instagram profile"
+                            class="socials_link"
+							>Instagram <span><i class="fa-solid fa-arrow-up-right-from-square"></i></a
+						>
+					</li>
+				</ul>
+			</section>
+			<div class="hobby_dislike_wrapper">
+				<section class="info_section">
+					<h3>My Hobbies</h3>
+					<ul data-testid="test-user-hobbies" class="tags">
+						<li>Movies</li>
+						<li>Books</li>
+						<li>Board Games</li>
+						<li>Sleeping</li>
+						<li>Research and Tech.</li>
+						<li>Music & Dancing</li>
+					</ul>
+				</section>
+				<section class="info_section">
+					<h3>My Dislikes</h3>
+					<ul data-testid="test-user-dislikes" class="tags dislikes">
+						<li>Noise</li>
+						<li>Doing Laundry</li>
+						<li>Going out</li>
+						<li>Hot Weather</li>
+						<li>Stress</li>
+					</ul>
+				</section>
+			</div>
+		</article>
+		<script src="scripts.js"></script>
+	</body>
+</html>

@@ -11,6 +11,21 @@
 		></script>
 	</head>
 	<body>
+		<header>
+			<div class="logo_container">
+				<a href="index.html"><h3>Truella.io</h3></a>
+				<button class="menu_toggle" aria-label="Toggle navigation">
+					<i class="fa-solid fa-bars"></i>
+				</button>
+			</div>
+			<nav role="navigation">
+				<ul>
+					<li><a href="index.html" class="active">Home</a></li>
+					<li><a href="about.html">About Me</a></li>
+					<li><a href="contact.html">Contact Me</a></li>
+				</ul>
+			</nav>
+		</header>
 		<article data-testid="test-profile-card" class="profile_card_container">
 			<div class="time_container">
 				<p>
@@ -47,7 +62,7 @@
 							target="_blank"
 							rel="noopener noreferrer"
 							aria-label="Visit Mistura’s LinkedIn profile"
-                            class="socials_link"
+							class="socials_link"
 							>LinkedIn
 							<span><i class="fa-solid fa-arrow-up-right-from-square"></i></span
 						></a>
@@ -58,9 +73,10 @@
 							target="_blank"
 							rel="noopener noreferrer"
 							aria-label="Visit Mistura’s Github profile"
-                            class="socials_link"
-							>Github <span><i class="fa-solid fa-arrow-up-right-from-square"></i></a
-						>
+							class="socials_link"
+							>Github
+							<span><i class="fa-solid fa-arrow-up-right-from-square"></i></span
+						></a>
 					</li>
 					<li>
 						<a
@@ -68,9 +84,10 @@
 							target="_blank"
 							rel="noopener noreferrer"
 							aria-label="Visit Mistura’s Instagram profile"
-                            class="socials_link"
-							>Instagram <span><i class="fa-solid fa-arrow-up-right-from-square"></i></a
-						>
+							class="socials_link"
+							>Instagram
+							<span><i class="fa-solid fa-arrow-up-right-from-square"></i></span
+						></a>
 					</li>
 				</ul>
 			</section>
@@ -99,5 +116,15 @@
 			</div>
 		</article>
 		<script src="scripts.js"></script>
+		<script>
+			const menuToggle = document.querySelector(".menu_toggle");
+			const navList = document.querySelector("nav ul");
+
+			menuToggle.addEventListener("click", () => {
+				const expanded = menuToggle.getAttribute("aria-expanded") === "true";
+				menuToggle.setAttribute("aria-expanded", !expanded);
+				navList.classList.toggle("show");
+			});
+		</script>
 	</body>
 </html>

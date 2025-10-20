@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>About Me</title>
+		<link rel="stylesheet" href="styles.css" />
+		<script
+			src="https://kit.fontawesome.com/6e8aee6f47.js"
+			crossorigin="anonymous"
+		></script>
+	</head>
+
+	<body>
+		<header>
+			<div class="logo_container">
+				<a href="index.html"><h3>Truella.io</h3></a>
+				<button class="menu_toggle" aria-label="Toggle navigation">
+					<i class="fa-solid fa-bars"></i>
+				</button>
+			</div>
+			<nav role="navigation">
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="about.html" class="active">About Me</a></li>
+					<li><a href="contact.html">Contact Me</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main data-testid="test-about-page" class="about_container">
+			<section data-testid="test-about-bio" class="about_section">
+				<h2>My Bio</h2>
+				<p>What else do you wanna know?! <strong>My secrets?????</strong></p>
+				<p>
+					Anyhoo..I'm 5ft tall...or short. Dark skin. I love ice cream. Love the
+					smell or rain. Love the sunset.
+				</p>
+				<p>
+					When I'm not writing codes or sleeping my ass off, I'm playing games
+					like scrabble, jig saw, sudoku, a little bit of chess. Hope this
+					helps, namaste bruh.
+				</p>
+			</section>
+
+			<section data-testid="test-about-goals" class="about_section">
+				<h2>My Goals in This Program</h2>
+				<p>
+					My main goal in this HNG program is simple; make it all the way to
+					Stage 10 and proudly come out a finalist.
+				</p>
+				<p>
+					I joined because everyone kept talking about how tough it is, some
+					even said people fall sick from the stress! Well, I love a good
+					challenge, and I’m definitely here to prove them wrong.
+				</p>
+				<p>
+					Beyond that, I want to push myself harder, build more projects to
+					enrich my portfolio website, and collaborate with other talented
+					people in the community. Growth, connections, and a little bit of fun
+					along the way...that’s the plan. So help me God
+				</p>
+			</section>
+
+			<section data-testid="test-about-confidence" class="about_section">
+				<h2>Areas of Low Confidence</h2>
+				<p>Hmmm..</p>
+				<p>
+					I'd say anything that requires talk to a people one on one.
+					Presentations and all that. I love been behind the scenes, working my
+					magic.
+				</p>
+			</section>
+
+			<section data-testid="test-about-future-note" class="about_section">
+				<h2>Note to My Future Self</h2>
+				<p>
+					Know that I am doing my best right now to create the best version of
+					you there can be...
+				</p>
+			</section>
+
+			<section data-testid="test-about-extra" class="about_section">
+				<h2>Extra Thoughts</h2>
+				<p>There's always an extra thought.</p>
+			</section>
+		</main>
+		<script>
+			const menuToggle = document.querySelector(".menu_toggle");
+			const navList = document.querySelector("nav ul");
+
+			menuToggle.addEventListener("click", () => {
+				const expanded = menuToggle.getAttribute("aria-expanded") === "true";
+				menuToggle.setAttribute("aria-expanded", !expanded);
+				navList.classList.toggle("show");
+			});
+		</script>
+	</body>
+</html>

@@ -1,9 +1,9 @@
 
 # 🌸 Mistura's Profile Page
 
-A simple, responsive **profile card** built with **HTML, CSS, and JavaScript** for the **HNG Stage 0 Frontend Task**.
+A simple, responsive multipage **profile website** built with **HTML, CSS, and JavaScript** for the **HNG Stage 0 and 1 Frontend Task**.
 
-The page displays user information, hobbies, dislikes, social links.
+The page displays user information, hobbies, dislikes, social links, and a contact me section
 
 ---
 
@@ -21,6 +21,8 @@ The page displays user information, hobbies, dislikes, social links.
 profile_page/
 │
 ├── index.html          # Main HTML file
+├── about.html          # HTML file
+├── contact.html         # HTML file
 ├── styles.css          # Stylesheet
 ├── scripts.js          # JavaScript 
 ├── images/
